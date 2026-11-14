@@ -6,3 +6,74 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     Author     : Wilstan Sanquer
 */
 
+.login-global {
+    display: flex;
+    justify-content: space-between;
+}
+
+.login-left {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    width: 60%;
+    padding: 100px 0 0 40px;
+    box-sizing: border-box;
+    padding: 200px 60px;
+}
+
+.login-left img {
+    height: auto;
+    width: 70%;
+}
+
+.login-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 40%;
+    background-color: #f5f5f5;
+    padding: 200px 70px;
+    box-sizing: border-box;
+    text-align: right;
+}
+
+.login-right h2 {
+    margin: 0;
+}
+
+.login-input {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.login-input input,
+.login-right button {
+    width: 250px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.login-right button {
+    align-self: flex-end;
+    padding: 5px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.login-right p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: grey;
+    width: 60%;
+    align-self: flex-end;
+    text-align: left;
+    margin: 0;
+}
+
+.login-right p svg {
+    flex-shrink: 0;
+}

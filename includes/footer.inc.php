@@ -15,6 +15,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
             <p>- Robin Vorberg</p>
             <p>- Wilstan Sanquer</p>
         </div> 
+        
         <div class="footer-right">
             <h4>Cüppers Automotive on the web</h4>
             <div class="link-list">
