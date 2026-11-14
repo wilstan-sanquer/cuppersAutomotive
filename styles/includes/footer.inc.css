@@ -1,0 +1,32 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Author     : Wilstan Sanquer
+*/
+
+footer {
+    border: 1px solid red;
+    padding: 20px 250px;
+}
+
+.copyright {
+    margin: 50px 0px 0px;
+    text-align: center;
+}
+
+.footer-global  {
+    display: flex;
+    justify-content: space-between;
+}
+
+.link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.link-list a {
+    color: black;
+}
