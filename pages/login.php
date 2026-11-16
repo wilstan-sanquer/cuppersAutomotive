@@ -19,7 +19,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
             <div class="login-right">
                 <h2>Sign in with your Cüppers ID</h2>
                 <div class="login-input">
-                    <span>user ID :</span>
+                    <span>User ID :</span>
                     <input type="text">
                     <span>Password :</span>
                     <input type="password"> 

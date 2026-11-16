@@ -10,8 +10,8 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border: 1px solid red;
     padding: 20px 50px;
+    background-color: #1a1a1a;
 }
 
 nav a {
@@ -30,4 +30,9 @@ nav a {
     display: flex;
     align-items: center;
     gap: 50px;
+}
+
+.menu svg,
+.menu a {
+    color: #f5f5f5;
 }
