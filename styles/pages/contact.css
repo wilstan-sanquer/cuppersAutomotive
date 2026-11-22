@@ -6,3 +6,108 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     Author     : Wilstan Sanquer
 */
 
+.contact {
+    margin: 50px 300px;
+    padding: 50px;
+    border: 1px solid #1a1a1a;
+    background-color: #1a1a1a;
+    border-radius: 20px;
+    color: #f5f5f5;
+}
+
+.contact h1 {
+    text-align: center;
+}
+
+.information-name {
+    display: flex;
+    gap: 30px;
+}
+
+.field-firstname,
+.field-lastname {
+    flex: 1;
+}
+
+.field-label {
+    display: block;
+    margin: 15px 0 5px;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.input-row svg {
+    flex-shrink: 0;
+}
+
+.field-lastname .input-row {
+    padding-left: 32px;
+}
+
+.contact-info input:not([type="checkbox"]),
+.contact-info textarea {
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    background: #2a2a2a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    color: #f5f5f5;
+}
+
+.input-row--top {
+    align-items: flex-start;
+}
+
+.input-row--top svg {
+    margin-top: 12px;
+}
+
+.contact-info textarea {
+    height: 200px;
+    resize: vertical;
+}
+
+.contact-info .case {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.contact-info button[type="submit"] {
+    margin-top: 25px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    background: #222;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Select du pays */
+.country-select select {
+    -webkit-appearance: none;
+    appearance: none;
+    box-sizing: border-box;
+    min-width: 220px;
+    padding: 12px 44px 12px 16px; /* place à droite pour la flèche */
+    background-color: #f2f2f2;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6l6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.country-select select:focus {
+    outline: 2px solid #222;
+    outline-offset: 2px;
+}
