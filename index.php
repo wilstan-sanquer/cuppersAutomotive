@@ -10,7 +10,18 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
     ?>
     <body>
         <?php require_once __DIR__ . '/includes/navBar.inc.php'; ?>
-
+        <section class="hero">
+            <div class="video">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/videos/LamborghiniBlack.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Lamborghini<br>Aventador</h1>
+                <h2><strong>Cüppers Automotive</strong></h2>
+            </div>
+        </section>
         <?php require_once __DIR__ . '/includes/footer.inc.php'; ?>
     </body>
 </html>

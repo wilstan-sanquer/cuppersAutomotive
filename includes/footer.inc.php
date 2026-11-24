@@ -34,7 +34,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
                 <a href="<?= $basePath ?>pages/store.php">Store</a>
                 <a href="<?= $basePath ?>pages/company.php">Company</a>
                 <a href="<?= $basePath ?>pages/contact.php">Contact</a>
-                <a href="<?= $basePath ?>pages/login.php">Login</a>
+                <a href="<?= $basePath ?>pages/login.php">Sign-in</a>
             </div>
         </div> 
     </div>

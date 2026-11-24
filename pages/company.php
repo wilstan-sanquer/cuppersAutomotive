@@ -12,7 +12,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
         <?php require_once __DIR__ . '/../includes/navBar.inc.php'; ?>
         <section class="about">
             <div class="about-left">
-                <img src="<?= $basePath ?>assets/illustration/entreprise.jpg" alt="alt"/>
+                <img src="<?= $basePath ?>assets/illustrations/entreprise.jpg" alt="alt"/>
             </div>
             
             <div class="about-right">
