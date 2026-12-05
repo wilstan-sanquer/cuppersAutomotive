@@ -6,6 +6,27 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     Author     : Wilstan Sanquer
 */
 
+.back-top {
+    display: flex;
+    flex-direction: column;     /* flèche au-dessus du texte */
+    align-items: center;        /* centrage horizontal */
+    gap: 1rem;
+    padding: 3rem 1rem;
+    color: #fff;                /* le SVG en hérite via currentColor */
+}
+
+.top-arrow {
+    width: 40px;
+    height: 40px;
+    stroke-width: 1;            /* trait fin, remplace le 2 du HTML */
+}
+
+.back-top p {
+    margin: 0;                  /* retire la marge par défaut */
+    font-family: "Barlow", sans-serif;
+    font-size: 1.5rem;
+}
+
 footer {
     padding: 20px 50px;
     background-color: #1a1a1a;
@@ -20,6 +41,7 @@ footer {
 .footer-global  {
     display: flex;
     justify-content: space-between;
+    margin-top: 50px;
 }
 
 .link-list {

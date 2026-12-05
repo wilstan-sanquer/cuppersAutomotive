@@ -65,3 +65,31 @@ a {
   font-weight: 300;
   line-height: 1.05;
 }
+
+.last-models {
+    display: flex;
+    margin: 80px 260px; 
+    gap: 20%;
+    justify-content: center;
+}
+
+.car-models img {
+    width: 350px;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.car-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.car-name h3,
+.car-name svg {
+    color: black;
+}
