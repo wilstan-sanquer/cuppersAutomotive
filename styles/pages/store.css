@@ -2,7 +2,364 @@
 Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
 Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
 */
-/* 
-    Author     : Wilstan Sanquer
+/*
+    Page Store - Cüppers Automotive
 */
 
+.store-page {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+/* En-tête de la page Store */
+.store-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 50px 80px;
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+    border-top: 1px solid #2e2e2e;
+}
+
+.store-hero-content h1 {
+    margin: 0 0 10px;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.store-hero-content p {
+    margin: 0;
+    color: #cccccc;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.store-cart-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.store-cart-btn:hover {
+    background-color: #e6e6e6;
+}
+
+/* Sections par pays (France / Allemagne) */
+.store-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 30px;
+}
+
+.store-section + .store-section {
+    padding-top: 10px;
+    padding-bottom: 80px;
+}
+
+.store-section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.store-section-header h2 {
+    margin: 0;
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+
+/* Petits drapeaux en CSS pur */
+.store-flag {
+    display: inline-block;
+    width: 28px;
+    height: 18px;
+    border-radius: 4px;
+    border: 1px solid #d4d4d4;
+}
+
+.store-flag-fr {
+    background: linear-gradient(to right, #0055A4 33%, #FFFFFF 33% 66%, #EF4135 66%);
+}
+
+.store-flag-de {
+    background: linear-gradient(to bottom, #000000 33%, #DD0000 33% 66%, #FFCE00 66%);
+}
+
+/* Grille de voitures (2 colonnes sur grand écran) */
+.store-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Carte véhicule */
+.store-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #e5e5e5;
+}
+
+.store-card img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    display: block;
+}
+
+.store-card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px;
+}
+
+.store-origin {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #666666;
+}
+
+.store-card-body h3 {
+    margin: 6px 0 10px;
+    font-size: 1.35rem;
+    font-weight: 600;
+}
+
+.store-desc {
+    margin: 0 0 14px;
+    color: #444444;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.store-specs {
+    margin: 0 0 20px;
+    padding: 10px 14px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #222222;
+}
+
+.store-card-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.store-price {
+    font-size: 1.35rem;
+    font-weight: 600;
+}
+
+.store-buy-btn {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 12px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.store-buy-btn:hover {
+    background-color: #333333;
+}
+
+.store-buy-btn.is-added {
+    background-color: #1e6f43;
+}
+
+/* Panier latéral */
+.store-cart-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: none;
+    justify-content: flex-end;
+    z-index: 1000;
+}
+
+.store-cart-overlay.is-open {
+    display: flex;
+}
+
+.store-cart-panel {
+    width: 100%;
+    max-width: 420px;
+    height: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.store-cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+.store-cart-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.store-cart-close {
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.store-cart-items {
+    padding: 20px 24px;
+    flex: 1;
+}
+
+.store-cart-empty {
+    color: #666666;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.store-cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+}
+
+.store-cart-item strong {
+    display: block;
+    font-size: 0.95rem;
+}
+
+.store-cart-item span {
+    font-size: 0.88rem;
+    color: #555555;
+}
+
+.store-remove-btn {
+    border: none;
+    background: transparent;
+    color: #b02a2a;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Formulaire de commande dans le panier */
+.store-order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 24px 28px;
+    background-color: #f5f5f5;
+    border-top: 1px solid #e0e0e0;
+}
+
+.store-order-form label {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.store-order-form input,
+.store-order-form select {
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 0.92rem;
+}
+
+.store-cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.15rem;
+    margin: 10px 0 6px;
+}
+
+.store-order-btn {
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.store-order-btn:hover {
+    background-color: #333333;
+}
+
+.store-order-btn:disabled {
+    background-color: #999999;
+    cursor: not-allowed;
+}
+
+/* Confirmation de commande */
+.store-cart-panel [hidden] {
+    display: none;
+}
+
+.store-order-success {
+    padding: 32px 24px;
+    text-align: center;
+}
+
+.store-order-success h3 {
+    margin: 0 0 12px;
+    color: #1e6f43;
+}
+
+.store-order-success p {
+    margin: 0 0 24px;
+    line-height: 1.6;
+    color: #333333;
+}
+
+/* Responsive mobile / tablette */
+@media (max-width: 850px) {
+    .store-hero {
+        padding: 35px 24px;
+    }
+
+    .store-grid {
+        grid-template-columns: 1fr;
+    }
+}
