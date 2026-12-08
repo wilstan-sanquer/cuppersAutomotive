@@ -22,6 +22,11 @@ nav a {
     text-decoration: none;
 }
 
+button a:hover,
+button svg:hover {
+    color: #E6C145;
+}   
+
 .logo {
     
 }

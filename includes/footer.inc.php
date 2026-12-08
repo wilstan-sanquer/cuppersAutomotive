@@ -4,10 +4,10 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to c
 Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to edit this template
 -->
 <footer>
-    <div class="back-top">
+    <a href="#top" class="back-top">
         <svg class="top-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-badge-up"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 11v6l-5 -4l-5 4v-6l5 -4l5 4" /></svg>
         <p>Back to top</p>
-    </div>
+    </a>
     <div class="footer-global">
         <div class="footer-left">
             <h4>Credits</h4>
@@ -42,6 +42,6 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
             </div>
         </div> 
     </div>
-    <p class="copyright">© <?php echo date("Y"); ?> Cüppers Automotive in <strong class="french">France</strong> and <strong class="germany">Germany</strong></p>
+    <p class="copyright">© 2026 - <?php echo date("Y"); ?> Cüppers Automotive in <strong class="french">France</strong> and <strong class="germany">Germany</strong></p>
 </footer>
     

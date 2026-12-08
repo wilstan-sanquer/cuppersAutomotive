@@ -45,6 +45,25 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
                     </a>
             </div>
         </section>
+        <section class="history">
+            <h2>Your journey begins here.</h2>
+            <div class="container-history">
+                <div class="information-history">
+                    <img src="assets/models/Porsche_911.jpg" alt="cars"/>
+                    <div class="description">
+                        <p>The first car sold by Cüppers Automotive was a Porsche 911 S Targa Classic. Since this first model, our passion for sports cars has never ceased.
+                        We strive to offer our customers carefully selected vehicles, combining character, quality and driving pleasure, 
+                        while seeking ever more competitive prices. Over the years, our offer has evolved, but our ambition remains the same: 
+                        to share our passion and help each customer find the car that suits them.
+                        </p>
+                        <img src="assets/logo/Logo_Porsche.webp" alt="logo porsche" class="logo-description"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="advertisement">
+            
+        </section>
         <?php require_once __DIR__ . '/includes/footer.inc.php'; ?>
     </body>
 </html>
