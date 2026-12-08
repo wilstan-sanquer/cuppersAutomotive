@@ -6,6 +6,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHPWebPage.php to 
 <html>
     <?php
     $basePath = '../';
+        require_once __DIR__ . '/../includes/head.inc.php'; 
+
     require_once __DIR__ . '/../includes/connexion.inc.php';
 
     // ===================== TRAITEMENT DU FORMULAIRE DE CONTACT =====================
